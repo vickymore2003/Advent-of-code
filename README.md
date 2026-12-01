@@ -1,2 +1,2 @@
-# Advent_of_code2026
+# Advent-of-code
 2026 challenge
